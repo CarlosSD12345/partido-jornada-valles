@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partido de la Jornada - Liga Veteranos Vallès</title>
+    <style>
+        body { 
+            background-color: #0b1d15; 
+            color: white; 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 20px; 
+            text-align: center; 
+        }
+        .container { 
+            max-width: 600px; 
+            margin: 0 auto; 
+        }
+        h1 { 
+            color: #2ecc71; 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+        .poster { 
+            width: 100%; 
+            border-radius: 12px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5); 
+            margin-bottom: 20px; 
+            border: 2px solid #1f4733;
+        }
+        .comentario { 
+            background-color: #11291e; 
+            padding: 20px; 
+            border-radius: 10px; 
+            border-left: 5px solid #2ecc71; 
+            text-align: left; 
+            font-size: 1.1rem; 
+            line-height: 1.5; 
+            margin-bottom: 25px; 
+        }
+        .btn-votar { 
+            display: inline-block; 
+            background-color: #2ecc71; 
+            color: #0b1d15; 
+            padding: 15px 30px; 
+            text-decoration: none; 
+            border-radius: 8px; 
+            font-weight: bold; 
+            font-size: 1.2rem; 
+            transition: transform 0.2s; 
+            margin-bottom: 30px;
+        }
+        .btn-votar:hover { 
+            transform: scale(1.05); 
+            background-color: #27ae60; 
+        }
+        .footer { 
+            color: #a3b8af; 
+            font-size: 0.9rem; 
+            border-top: 1px solid #1f4733; 
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⚽ Partido de la Jornada</h1>
+        
+        <!-- CARTEL: La imagen debe llamarse cartel.jpg -->
+        <img src="cartel.jpg" alt="Cartel del Partido" class="poster">
+        
+        <!-- COMENTARIO: Edita el texto de aquí abajo cada semana -->
+        <div class="comentario">
+            <strong>🔥 Duelo de titanes en Fontetas.</strong><br><br>
+            La Sabadellenca llega 2ª tras ganar 5-1 al Ripollet, pero el Cerdanyola no ha perdido en casa en toda la temporada. ¿Quién se llevará los 3 puntos?<br><br>
+            <em>¡Vota por tu ganador!</em>
+        </div>
+
+        <!-- BOTÓN VOTAR: Cambia el enlace # por tu enlace de StrawPoll o Instagram -->
+        <a href="#" class="btn-votar">🗳️ VOTAR GANADOR</a>
+
+        <div class="footer">
+            Liga de Fútbol Veteranos del Vallès
+        </div>
+    </div>
+</body>
+</html>
