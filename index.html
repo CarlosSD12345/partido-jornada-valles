@@ -83,7 +83,18 @@
 </head>
 <body>
     <div class="container">
-        <a href="https://carlossd12345.github.io/liga-veteranos-valles/" class="btn-volver">⬅️ Volver al menú principal</a>
+        <a href="#" id="btn-volver" class="btn-volver">⬅️ Volver al menú principal</a>
+   <script>
+   (function() {
+     var referrer = document.referrer;
+     var btn = document.getElementById('btn-volver');
+     if (referrer && (referrer.indexOf('carlossd12345.github.io') !== -1)) {
+       btn.href = referrer;
+     } else {
+       btn.href = 'https://carlossd12345.github.io/liga-veteranos-valles/';
+     }
+   })();
+   </script>
         <h1>⚽ Partido de la Jornada</h1>
         
         <!-- CARTEL: La imagen debe llamarse cartel.jpg -->
